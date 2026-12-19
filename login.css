@@ -1,0 +1,200 @@
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: white;
+    min-height: 100vh;
+    font-family: 'poppins', sans-serif;
+}
+
+
+/* POPPINS FONTS */
+
+@font-face {
+    font-family: 'poppins';
+    src: url('./assets/Poppins-Bold.ttf') format('truetype');
+    font-weight: 700;
+}
+
+@font-face {
+    font-family: 'poppins';
+    src: url('./assets/Poppins-Medium.ttf') format('truetype');
+    font-weight: 500;
+}
+
+@font-face {
+    font-family: 'poppins';
+    src: url('./assets/Poppins-Regular.ttf') format('truetype');
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: 'poppins';
+    src: url('./assets/Poppins-SemiBold.ttf') format('truetype');
+    font-weight: 600;
+}
+
+
+/* MAIN CONTAINER */
+
+.maincontainer {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    min-height: 100vh;
+}
+
+
+/* LEFT CONTAINER */
+
+.leftContainer {
+    width: 50%;
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    padding: 40px;
+    background-color: #ffffff;
+}
+
+
+/* WELCOME SECTION */
+
+.welcome {
+    width: 100%;
+    max-width: 330px;
+    margin-bottom: 28px;
+}
+
+.welcometitle {
+    font-family: 'poppins', sans-serif;
+    font-size: 25px;
+    font-weight: 600;
+    color: #080808;
+    margin-bottom: 5px;
+}
+
+.welcometext {
+    font-size: 11px;
+    font-weight: 400;
+    color: #888888;
+}
+
+
+/* FORM SECTION */
+
+.titleWithForm {
+    width: 100%;
+    max-width: 330px;
+}
+
+.formcontainer {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 16px;
+}
+
+
+/* INPUT GROUP */
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.input-group label {
+    font-size: 11px;
+    font-weight: 500;
+    color: #222222;
+}
+
+.inputfield {
+    width: 100%;
+    height: 39px;
+
+    padding: 0 12px;
+
+    border: 1px solid #cccccc;
+    border-radius: 10px;
+
+    background-color: transparent;
+    outline: none;
+
+    font-family: 'poppins', sans-serif;
+    font-size: 11px;
+
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+}
+
+.inputfield:focus {
+    border-color: #ed414e;
+}
+
+/* SIGN UP BUTTON */
+
+.cta {
+    width: 100%;
+    height: 40px;
+
+    background-color: #ed414e;
+    color: white;
+
+    border: none;
+    border-radius: 10px;
+
+    font-family: 'poppins', sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+
+    cursor: pointer;
+
+    box-shadow: 0 3px 7px rgba(237, 65, 78, 0.25);
+}
+
+.cta:hover {
+    background-color: #d93240;
+}
+
+
+/* RIGHT SIDE IMAGE */
+
+.right_img {
+    width: 50%;
+    min-height: 100vh;
+    background-image: url("./Right Side.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .maincontainer {
+        flex-direction: column;
+    }
+
+    .leftContainer {
+        width: 100%;
+        min-height: 100vh;
+        padding: 30px 20px;
+    }
+
+    .right_img {
+        width: 100%;
+        min-height: 450px;
+    }
+
+}
