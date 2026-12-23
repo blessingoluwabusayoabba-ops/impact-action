@@ -1,252 +1,289 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Make an Impact | IAF</title>
-<link rel="stylesheet" href="impactaction.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Make an Impact | Impact Action Foundation</title>
+    <link rel="stylesheet" href="impactaction.css">
 </head>
-
 <body>
 
-<header>
-    <a href="#" class="logo">
-        <img src="image 83.png">
-        <div class="logo-description">
-            IMPACT ACTION FOUNDATION<br>
-            BUILDING A BETTER FUTURE
+    <!-- Header -->
+    <header class="site-header">
+        <a href="index.html" class="brand">
+            <img src="./image 83.png" alt="Impact Action Logo" class="brand-logo">
+            <div class="brand-text">
+                <strong>IMPACT ACTION FOUNDATION LTD/GTE</strong>
+                <span>IMPACTING TODAY, SUSTAINING TOMORROW</span>
+            </div>
+        </a>
+
+        <nav class="site-nav">
+            <ul>
+                <li><a href="./about_impactaction.html">ABOUT</a></li>
+                <li><a href="./programmes.html">PROGRAMMES</a></li>
+                <li><a href="./impact.html">IMPACT</a></li>
+                <li><a href="./partner.html">PARTNERS</a></li>
+                <li><a href="./blog.html">BLOG</a></li>
+            </ul>
+        </nav>
+
+        <div class="header-actions">
+            <a href="partner_with_us.html" class="btn-outline-sm">PARTNER WITH US</a>
+            <a href="index.html" class="btn-donate">DONATE</a>
         </div>
-    </a>
+    </header>
 
-    <nav>
-        <a href="about_impactaction.html">ABOUT</a>
-        <a href="programmes.html">PROGRAMMES</a>
-        <a href="apply.html">APPLY</a>
-        <a href="past_events.html">PAST EVENTS</a>
-        <a href="blog.html">BLOG</a>
-        <a href="partner_with_us.html">PARTNER WITH US</a>
-        <a href="index.html" class="nav-button">DONATE</a>
-    </nav>
-</header>
+    <main>
+        <!-- Make an Impact Hero -->
+        <section class="impact-hero">
+            <h1>Make an Impact</h1>
+            <p>
+                Your donation directly fuels our work across education, environment, and enterprise. Join us in
+                building communities that are empowered to sustain their own progress.
+            </p>
+        </section>
 
-<main>
-
-    <section class="impact-hero">
-        <h1>Make an Impact</h1>
-        <p>
-            Your donation directly helps us create real solutions,
-            strengthen communities, and make a positive difference
-            in the lives of people.
-        </p>
-    </section>
-
-    <section class="bank-section">
-        <div class="bank-heading">
-            <h2>Bank Transfer Details</h2>
-            <p>Make your donation directly to our bank account.</p>
-        </div>
-
-        <div class="bank-details">
-            <div class="bank-item">
-                <small>Account Number</small>
-                <div class="bank-value">
-                    <span>1310314544</span>
-                    <span class="copy-label">COPY</span>
-                </div>
+        <!-- Bank Transfer Details -->
+        <section class="bank-section">
+            <div class="bank-heading">
+                <h2>Bank Transfer Details</h2>
+                <p>Direct transfers can be made to our official account</p>
             </div>
 
-            <div class="bank-item">
-                <small>Bank Name</small>
-                <div class="bank-value">
-                    <span>Providus Bank</span>
-                    <span class="copy-label">COPY</span>
-                </div>
-            </div>
-
-            <div class="bank-item">
-                <small>Account Name</small>
-                <div class="bank-value">
-                    <span>Impact Action Foundation LTD</span>
-                    <span class="copy-label">COPY</span>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section class="contact-section">
-        <div class="section-kicker">— GET IN TOUCH</div>
-        <h2>Start a conversation</h2>
-
-        <div class="contact-layout">
-
-            <div class="contact-card">
-                <h3>Contact Information</h3>
-
-                <div class="contact-item">
-                    <div class="contact-icon">✉</div>
-                    <div>
-                        <h4>Email</h4>
-                        <p>Add the foundation's official email address.</p>
+            <div class="bank-details">
+                <div class="bank-item">
+                    <small>ACCOUNT NUMBER</small>
+                    <div class="bank-value">
+                        <span id="acct-num">1310314544</span>
+                        <button type="button" class="copy-btn" data-copy="1310314544">COPY</button>
                     </div>
                 </div>
 
-                <div class="contact-item">
-                    <div class="contact-icon">⌕</div>
-                    <div>
-                        <h4>Phone</h4>
-                        <p>Add the foundation's official phone number.</p>
+                <div class="bank-item">
+                    <small>BANK NAME</small>
+                    <div class="bank-value">
+                        <span>Providus Bank</span>
+                        <button type="button" class="copy-btn" data-copy="Providus Bank">COPY</button>
                     </div>
                 </div>
 
-                <div class="contact-item">
-                    <div class="contact-icon">⌖</div>
-                    <div>
-                        <h4>Headquarters</h4>
-                        <p>Add the foundation's official office address.</p>
+                <div class="bank-item">
+                    <small>ACCOUNT NAME</small>
+                    <div class="bank-value">
+                        <span>Impact Action Foundation LTD</span>
+                        <button type="button" class="copy-btn" data-copy="Impact Action Foundation LTD">COPY</button>
                     </div>
                 </div>
             </div>
+        </section>
 
-            <form class="message-card">
-                <h3>Send us a Message</h3>
+        <!-- Get in Touch / Contact Section -->
+        <section class="contact-section">
+            <div class="section-eyebrow">
+                <span class="eyebrow-num">01</span>
+                <span class="eyebrow-line">—</span>
+                <span class="eyebrow-label">GET IN TOUCH</span>
+            </div>
 
-                <div class="form-row">
+            <h2>Start a conversation with us.</h2>
+
+            <div class="contact-layout">
+                <!-- Contact Information -->
+                <div class="contact-card">
+                    <h3>Contact Information</h3>
+
+                    <div class="contact-item">
+                        <div class="contact-icon" aria-hidden="true">✉</div>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@impactactionfoundation.com</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon" aria-hidden="true">☎</div>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+234 902 546 4342 | +234 902 546 4343</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon" aria-hidden="true">⌖</div>
+                        <div>
+                            <h4>Headquarters</h4>
+                            <p>Plot 502, Dalaba Street, Off Michael Okpara Way, Wuse Zone 5, Abuja, Nigeria.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Send us a Message Form -->
+                <form class="message-card">
+                    <h3>Send us a Message</h3>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input id="name" type="text" placeholder="Your full name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input id="email" type="email" placeholder="name@example.com" required>
+                        </div>
+                    </div>
+
                     <div class="form-group">
-                        <label for="name">Full Name</label>
-                        <input id="name" type="text" placeholder="Your full name">
+                        <label>What is this about?</label>
+                        <div class="topic-list">
+                            <button type="button" class="topic">GENERAL ENQUIRY</button>
+                            <button type="button" class="topic active">PROGRAMME QUESTION</button>
+                            <button type="button" class="topic">PARTNERSHIP</button>
+                            <button type="button" class="topic">MEDIA &amp; PRESS</button>
+                            <button type="button" class="topic">VOLUNTEERING</button>
+                            <button type="button" class="topic">SOMETHING ELSE</button>
+                        </div>
                     </div>
 
                     <div class="form-group">
-                        <label for="email">Email Address</label>
-                        <input id="email" type="email" placeholder="Your email address">
+                        <label for="message">Your message</label>
+                        <textarea id="message" placeholder="Write your message here..." required></textarea>
                     </div>
-                </div>
 
-                <div class="form-group">
-                    <label>What are you interested in?</label>
+                    <div class="message-bottom">
+                        <p>
+                            Sending records your message with the foundation. Nothing is published or shared.
+                        </p>
 
-                    <div class="topic-list">
-                        <button type="button" class="topic">GENERAL INQUIRY</button>
-                        <button type="button" class="topic active">BECOME A PARTNER</button>
-                        <button type="button" class="topic">VOLUNTEER</button>
-                        <button type="button" class="topic">MAKE A DONATION</button>
-                        <button type="button" class="topic">COLLABORATION</button>
-                        <button type="button" class="topic">OTHER</button>
+                        <button class="orange-button" type="submit">
+                            SEND MESSAGE &rsaquo;
+                        </button>
                     </div>
-                </div>
+                </form>
+            </div>
+        </section>
+    </main>
 
-                <div class="form-group">
-                    <label for="message">Your Message</label>
-                    <textarea id="message"
-                        placeholder="Write your message here..."></textarea>
-                </div>
+    <!-- Footer -->
+    <footer class="site-footer" id="footer">
+        <div class="footer-container">
+            <div class="footer-top">
+                <h2>
+                    Together, we can build a more<br>
+                    <span>sustainable future.</span>
+                </h2>
+            </div>
 
-                <div class="message-bottom">
-                    <p>
-                        Sending records your message with the foundation. Nothing is published or shared.  
+            <div class="footer-grid">
+                <div class="footer-brand-col">
+                    <a href="index.html" class="brand footer-brand">
+                        <img src="./image 83.png" alt="Impact Action Logo" class="brand-logo">
+                        <div class="brand-text">
+                            <strong>IMPACT ACTION</strong>
+                            <span>FOUNDATION LTD/GTE</span>
+                        </div>
+                    </a>
+
+                    <p class="footer-desc">
+                        A registered non-profit company limited by guarantee (Ltd/Gte), operating across Africa.
                     </p>
 
-                    <button class="orange-button" type="submit">
-                        SEND MESSAGE →
-                    </button>
+                    <ul class="footer-locations">
+                        <li>
+                            <span class="footer-pin" aria-hidden="true">&#9672;</span>
+                            <span>Plot 502, Dalaba Street, Off Michael Okpara Way, Wuse Zone 5, Abuja, Nigeria.</span>
+                        </li>
+                        <li>
+                            <span class="footer-pin" aria-hidden="true">&#9672;</span>
+                            <span>Abundant Life Private School, No. 11, Main Street, Kuchiyako Extension, Kuje Area Council, Abuja, Nigeria.</span>
+                        </li>
+                        <li>
+                            <span class="footer-pin" aria-hidden="true">&#9672;</span>
+                            <span>2nd Floor, ADDAS MALL, 8/10 Hakeem Balogun St, Alausa, Ikeja, Lagos.</span>
+                        </li>
+                    </ul>
                 </div>
-            </form>
 
-        </div>
-    </section>
+                <div class="footer-col">
+                    <h3>EXPLORE</h3>
+                    <ul>
+                        <li><a href="./about_impactaction.html">About</a></li>
+                        <li><a href="./programmes.html">Programmes</a></li>
+                        <li><a href="./impact.html">Impact</a></li>
+                        <li><a href="./partner.html">Partners</a></li>
+                        <li><a href="./blog.html">Insights</a></li>
+                        <li><a href="./contact.html">Contact</a></li>
+                    </ul>
+                </div>
 
-</main>
-
-<footer>
-    <div class="footer-inner">
-
-        <h2 class="footer-heading">
-            Together, we can build a more
-            <span>sustainable future.</span>
-        </h2>
-
-        <div class="footer-divider"></div>
-
-        <div class="footer-columns">
-
-            <div class="footer-column">
-                <div class="footer-logo">
-                    <img src="image 83.png">
-                    <div class="logo-description">
-                        IMPACT ACTION FOUNDATION<br>
-                        BUILDING A BETTER FUTURE
+                <div class="footer-col">
+                    <h3>REACH US</h3>
+                    <div class="footer-contact-block">
+                        <a href="mailto:info@impactactionfoundation.com" class="footer-email">
+                            info@impactactionfoundation.com
+                        </a>
+                        <div class="footer-phones">
+                            <a href="tel:+2349025464342">+234 902 546 4342,</a>
+                            <a href="tel:+2349025464343">+234 902 546 4343</a>
+                        </div>
+                        <p class="footer-hours">Mon &ndash; Fri, 09:00 &ndash; 17:00 WAT</p>
                     </div>
                 </div>
 
-                <p>
-                    Together, we are working towards a better
-                    future by supporting communities and creating
-                    meaningful opportunities.
-                </p>
-
-                <p>Follow us on our social media platforms.</p>
+                <div class="footer-col">
+                    <h3>NEWSLETTER</h3>
+                    <p class="footer-newsletter-copy">
+                        Field notes, measurement learnings and programme updates. Quarterly, no noise.
+                    </p>
+                    <form class="footer-newsletter-form" action="#" method="post">
+                        <label for="footer-email-input" class="sr-only">Your email</label>
+                        <input id="footer-email-input" type="email" name="email" placeholder="Your email" required>
+                        <button type="submit" aria-label="Subscribe to newsletter">&rarr;</button>
+                    </form>
+                </div>
             </div>
 
-            <div class="footer-column">
-                <h4>QUICK LINKS</h4>
-                <a href="about_impactaction.html">About</a>
-                <a href="programmes.html">Programmes</a>
-                <a href="apply.html">Apply</a>
-                <a href="events.html">Events</a>
-                <a href="blog.html">Blog</a>
-                <a href="donate.html">Donate</a>
+            <div class="footer-bottom">
+                <p>&copy; 2026 IMPACT ACTION FOUNDATION LTD/GTE</p>
+                <div class="footer-legal">
+                    <a href="./privacy.html">PRIVACY</a>
+                    <a href="./terms.html">TERMS</a>
+                    <a href="./annual-report.html">ANNUAL REPORT</a>
+                </div>
             </div>
-
-            <div class="footer-column">
-                <h4>REACH US</h4>
-                <p>Add official email address</p>
-                <p>Add official phone number</p>
-                <p>Add office address</p>
-            </div>
-
-            <div class="footer-column">
-                <h4>NEWSLETTER</h4>
-                <p>
-                    Subscribe to receive updates about our
-                    programmes and activities.
-                </p>
-
-                <input
-                    type="email"
-                    placeholder="Your email address"
-                    style="width:100%;padding:12px;background:transparent;
-                    border:1px solid #536273;color:white;margin-top:12px;"
-                >
-            </div>
-
         </div>
 
-        <div class="footer-bottom">
-            <p>© Impact Action Foundation. All rights reserved.</p>
-            <p>ABOUT &nbsp;&nbsp; TERMS &nbsp;&nbsp; PRIVACY POLICY</p>
-        </div>
+        <div class="footer-wordmark" aria-hidden="true">IMPACT ACTION</div>
+    </footer>
 
-    </div>
-
-    <div class="footer-watermark">IMPACT ACTION</div>
-</footer>
-
-<script>
-document.querySelectorAll(".topic").forEach(button => {
-    button.addEventListener("click", () => {
-        document.querySelectorAll(".topic").forEach(item => {
-            item.classList.remove("active");
+    <script>
+        // Topic selector
+        document.querySelectorAll(".topic").forEach(button => {
+            button.addEventListener("click", () => {
+                document.querySelectorAll(".topic").forEach(item => item.classList.remove("active"));
+                button.classList.add("active");
+            });
         });
 
-        button.classList.add("active");
-    });
-});
+        // Copy bank details
+        document.querySelectorAll(".copy-btn").forEach(btn => {
+            btn.addEventListener("click", () => {
+                const text = btn.getAttribute("data-copy");
+                navigator.clipboard.writeText(text).then(() => {
+                    const original = btn.textContent;
+                    btn.textContent = "COPIED";
+                    setTimeout(() => { btn.textContent = original; }, 1500);
+                });
+            });
+        });
 
-document.querySelector(".message-card").addEventListener("submit", event => {
-    event.preventDefault();
-    alert("Your message form is ready to be connected to the foundation's email system.");
-});
-</script>
+        // Message form submit
+        document.querySelector(".message-card").addEventListener("submit", event => {
+            event.preventDefault();
+            alert("Your message form is ready to be connected to the foundation's email system.");
+        });
+    </script>
 
 </body>
 </html>
